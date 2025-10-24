@@ -1,0 +1,17 @@
+### Geração de Hashtags para Viagem (Teste de Sucesso)
+POST http://localhost:5072/hashtags
+Content-Type: application/json
+
+{
+    "text": "Minha primeira corrida de 10km na praia. Foi um dia de sol e muita energia!",
+    "count": 6
+}
+
+### Geração de Hashtags para Receita (Teste de Sucesso)
+POST http://localhost:5072/hashtags
+Content-Type: application/json
+
+{
+    "text": "Receita de bolo de cenoura com cobertura de chocolate, perfeito para o café da tarde.",
+    "count": 5
+}
